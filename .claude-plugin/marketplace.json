@@ -1,0 +1,14 @@
+{
+  "name": "trimly",
+  "description": "Install Trimly, a Claude Code plugin that shortens prompts before Claude reads them.",
+  "owner": {
+    "name": "Trimly"
+  },
+  "plugins": [
+    {
+      "name": "trimly",
+      "source": "./trimly",
+      "description": "Shortens prompts before Claude sees them. It removes greetings, filler and repetition, and keeps every requirement, path, number, code block and example."
+    }
+  ]
+}
