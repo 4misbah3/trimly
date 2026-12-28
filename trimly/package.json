@@ -1,0 +1,15 @@
+{
+  "name": "trimly",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Trimly: a Claude Code plugin that shortens prompts without dropping requirements.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "validate": "claude plugin validate ."
+  }
+}
