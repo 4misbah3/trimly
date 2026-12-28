@@ -10,4 +10,4 @@ Run this command with the Bash tool:
 
 Show the command output to the user as it is. Do not edit files and do not do any other task.
 
-If the command fails because `node` is not found, tell the user: "Trimly stats need Node.js. Install it from https://nodejs.org, or open the log file `.trimly\\stats.jsonl` in your Windows user folder." Then stop.
+If the command fails because `node` is not found, tell the user: "Trimly stats need Node.js. Install it from https://nodejs.org, or open the log file `.trimly\stats.jsonl` in your Windows user folder." Then stop.
