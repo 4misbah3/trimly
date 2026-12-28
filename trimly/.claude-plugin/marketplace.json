@@ -1,0 +1,14 @@
+{
+  "name": "trimly-local",
+  "description": "Local catalog for the Trimly plugin.",
+  "owner": {
+    "name": "Trimly"
+  },
+  "plugins": [
+    {
+      "name": "trimly",
+      "source": "./",
+      "description": "Shortens prompts before Claude sees them. It removes greetings, filler and repetition, and keeps every requirement, path, number, code block and example."
+    }
+  ]
+}
