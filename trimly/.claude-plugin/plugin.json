@@ -1,0 +1,16 @@
+{
+  "name": "trimly",
+  "displayName": "Trimly",
+  "version": "1.0.0",
+  "description": "Shortens prompts before Claude sees them. It removes greetings, filler and repetition, and keeps every requirement, path, number, code block and example.",
+  "author": {
+    "name": "Trimly"
+  },
+  "license": "MIT",
+  "keywords": [
+    "prompt",
+    "tokens",
+    "shorten",
+    "compress"
+  ]
+}
