@@ -1,0 +1,6 @@
+{
+  "description": "Trimly hooks module: shortens prompts on prompt.submit",
+  "modules": [
+    "./register.js"
+  ]
+}
